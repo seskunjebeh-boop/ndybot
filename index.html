@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>NDY BOT — Sewa Bot WhatsApp</title>
+  <style>
+    :root{
+      --bg:#0b1220;
+      --card:#0f1720;
+      --accent:#00ff88;
+      --muted:#98a0aa;
+      --glass: rgba(255,255,255,0.03);
+      --glass2: rgba(255,255,255,0.02);
+      --radius:14px;
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      min-height:100vh;
+      background:
+        radial-gradient(800px 400px at 10% 10%, rgba(0,255,136,0.03), transparent 5%),
+        linear-gradient(180deg,#07101a 0%, #06121a 60%);
+      color:#eaf2ef;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      padding:28px 16px;
+    }
+
+    .wrap{max-width:980px;margin:0 auto}
+
+    header{
+      display:flex;
+      gap:16px;
+      align-items:center;
+      background:linear-gradient(90deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+      padding:18px;
+      border-radius:var(--radius);
+      border:1px solid rgba(255,255,255,0.03);
+    }
+    .logo{
+      width:84px;height:84px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#00c87a);
+      display:flex;align-items:center;justify-content:center;font-weight:800;color:#07101a;font-size:22px;
+      box-shadow:0 8px 30px rgba(0,255,136,0.06), inset 0 -6px 22px rgba(255,255,255,0.04);
+    }
+    header h1{margin:0;font-size:20px}
+    header p{margin:0;color:var(--muted);font-size:13px}
+
+    main{margin-top:20px;display:grid;grid-template-columns:1fr 360px;gap:18px}
+    @media(max-width:900px){ main{grid-template-columns:1fr} .side{order:2} }
+
+    .card{
+      background:linear-gradient(180deg,var(--card),var(--glass2));
+      padding:18px;border-radius:12px;border:1px solid rgba(255,255,255,0.03);
+      box-shadow:0 10px 40px rgba(2,6,23,0.6);
+    }
+
+    .features{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+    .badge{background:var(--glass);padding:8px 12px;border-radius:999px;color:var(--muted);font-size:13px}
+
+    .paket-grid{display:flex;gap:12px;flex-wrap:wrap;margin-top:14px}
+    .paket{
+      flex:1 1 140px;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+      padding:14px;border-radius:12px;border:1px solid rgba(255,255,255,0.03);
+      text-align:center;
+    }
+    .paket h3{margin:6px 0;color:var(--accent)}
+    .paket p{margin:0;color:var(--muted);font-weight:700}
+
+    .note{margin-top:12px;color:var(--muted);font-size:13px}
+
+    .side .cta{display:flex;flex-direction:column;gap:12px;align-items:stretch}
+    .big-btn{
+      display:inline-block;text-align:center;background:var(--accent);color:#041016;padding:12px 14px;border-radius:10px;
+      font-weight:800;text-decoration:none;border:0;box-shadow:0 10px 30px rgba(0,255,136,0.08);
+    }
+    .small{
+      display:inline-block;background:transparent;border:1px solid rgba(255,255,255,0.04);
+      padding:8px 12px;border-radius:10px;color:var(--muted);text-decoration:none;text-align:center;
+    }
+
+    .meta{font-size:13px;color:var(--muted);margin-top:8px}
+    footer{margin-top:22px;text-align:center;color:var(--muted);font-size:13px}
+
+    ul.features-list{padding-left:18px;margin:12px 0 0 0;color:var(--muted)}
+    ul.features-list li{margin:8px 0}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="logo">NDY</div>
+      <div>
+        <h1>NDY BOT</h1>
+        <p>Sewa Bot WhatsApp — Stiker • Downloader • Fun Menu • Welcome • Support</p>
+      </div>
+    </header>
+
+    <main>
+      <div>
+        <div class="card">
+          <h2>Kenapa pilih NDY BOT?</h2>
+          <div class="features">
+            <div class="badge">Uptime Terjaga</div>
+            <div class="badge">Tanpa Iklan</div>
+            <div class="badge">Limit 3 Grup / Nomor</div>
+            <div class="badge">Support Cepat</div>
+          </div>
+
+          <p style="margin-top:12px;color:var(--muted)">
+            NDY BOT dirancang buat komunitas & grup yang pengen hiburan + fitur praktis.
+            Kami jaga kestabilan, non-NSFW, dan siap bantu pas ada error.
+          </p>
+
+          <h3 style="margin-top:16px">Fitur Populer</h3>
+          <ul class="features-list">
+            <li><b>.sticker</b> — ubah foto jadi stiker</li>
+            <li><b>.toimg</b> — ubah stiker jadi gambar</li>
+            <li><b>.ytmp3 / .ytmp4</b> — download audio / video YouTube</li>
+            <li><b>.allmenu</b> — list semua perintah</li>
+            <li><b>.tts</b> — text to speech</li>
+          </ul>
+
+          <h3 style="margin-top:14px">Paket Harga</h3>
+          <div class="paket-grid">
+            <div class="paket">
+              <small>1 Minggu</small>
+              <h3>Rp 500</h3>
+              <p>Aktif 7 Hari</p>
+            </div>
+            <div class="paket">
+              <small>2 Minggu</small>
+              <h3>Rp 1.000</h3>
+              <p>Aktif 14 Hari</p>
+            </div>
+            <div class="paket">
+              <small>1 Bulan</small>
+              <h3>Rp 3.000</h3>
+              <p>Aktif 30 Hari</p>
+            </div>
+          </div>
+
+          <p class="note"><strong>Note:</strong> Bila waktu sewa habis, bot otomatis keluar dari grup.</p>
+        </div>
+      </div>
+
+      <aside class="side">
+        <div class="card">
+          <h3 style="margin:0 0 6px 0">Order Sekarang</h3>
+          <p class="meta">Klik tombol WA di bawah untuk pesan & konfirmasi bukti transfer</p>
+
+          <!-- ganti nomor di link jika perlu -->
+          <div style="margin-top:12px" class="cta">
+            <a class="big-btn" href="https://wa.me/6285753518821" target="_blank" rel="noopener">Order via WhatsApp</a>
+            <a class="small" href="tel:085753518821">Panggil: 0857-5351-8821</a>
+          </div>
+
+          <p class="meta" style="margin-top:10px">Pembayaran: Dana / OVO / GoPay / Transfer Bank</p>
+          <p class="meta">Slot tiap nomor: <strong>maks 3 grup</strong>. Full = waiting list.</p>
+        </div>
+
+        <div class="card" style="margin-top:12px">
+          <h4 style="margin:0 0 8px 0">Syarat singkat</h4>
+          <ul style="color:var(--muted);padding-left:18px;margin:0">
+            <li>No NSFW / Ilegal</li>
+            <li>Tidak bertanggung jawab jika admin grup melanggar aturan DownloaderA</li>
+            <li>Refund hanya jika bot down >24 jam</li>
+          </ul>
+        </div>
+      </aside>
+    </main>
+
+    <footer>
+      &copy; 2025 NDY BOT — Contact: <a href="https://wa.me/6285753518821" style="color:var(--accent);text-decoration:none">0857-5351-8821</a>
+    </footer>
+  </div>
+</body>
+</html>
